@@ -1,4 +1,4 @@
-## 4.2 Proxmox Mail Gateway Installation
+## Proxmox Mail Gateway Installation
 
 **Operating System:** Debian 12  
 **Web Interface Port:** `8006`  
