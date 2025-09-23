@@ -1,5 +1,7 @@
 ## Proxmox Mail Gateway Installation
 
+Proxmox Mail Gateway is an open-source email security platform based on Debian GNU/Linux. It protects your mail server from spam, viruses, trojans and phishing emails. The full featured mail proxy is deployed between the firewall and the internal mail server and allows to control all incoming and outgoing email traffic from a single platform with a central web-based management interface
+
 **Operating System:** Debian 12  
 **Web Interface Port:** `8006`  
 
