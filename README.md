@@ -140,5 +140,5 @@ Login with the admin account created during installation.
 ## 6. References
 
 - [iRedMail Docs](https://docs.iredmail.org/)
-- Postfix Admin
-- Proxmox Mail Gateway
+- [Postfix Admin](http://postfixadmin.sourceforge.net/)
+- [Proxmox Mail Gateway](https://www.proxmox.com/en/proxmox-mail-gateway/overview)
